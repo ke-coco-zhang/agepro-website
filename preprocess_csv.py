@@ -13,6 +13,7 @@ CSV_FILES = [
     os.path.join(SCRIPT_DIR, "csv_files", "BULK_LOAD_LupusTargets.csv"),
     os.path.join(SCRIPT_DIR, "csv_files", "BULK_LOAD_UScoTargets_B6.csv"),
     os.path.join(SCRIPT_DIR, "csv_files", "BULK_LOAD_UScoTargets_B7.csv"),
+    os.path.join(SCRIPT_DIR, "csv_files", "BULK_LOAD_OphTargets.csv"),
 ]
 
 OUTPUT_FILE = os.path.join(SCRIPT_DIR, "js", "data.js")
